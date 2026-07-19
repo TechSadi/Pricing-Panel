@@ -8,7 +8,7 @@ A simple and responsive **Pricing Panel** built using **HTML**, **CSS**, and **B
 
 ## 🚀 Live Demo
 
-🔗 link
+🔗 [Demo Link](https://techsadi.github.io/Pricing-Panel/)
 
 ## ✨ Features
 
